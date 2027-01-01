@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-31T22:03:58+00:00",
+ "generated_at": "2027-01-01T22:04:05+00:00",
  "market_date": "2026-12-31",
  "score": "126d return skipping the last 21d (6-1 momentum)",
- "universe_ranked": 500,
+ "universe_ranked": 502,
  "top_n_held": 10,
  "windows_sessions": {
   "chg_1d_pct": 1,
@@ -40,6 +40,20 @@
   },
   {
    "rank": 3,
+   "symbol": "SN",
+   "momentum_pct": 58.72,
+   "price": 239.71,
+   "in_portfolio": true,
+   "last_date": "2026-12-31",
+   "chg_1d_pct": -1.89,
+   "chg_1w_pct": -2.02,
+   "chg_1m_pct": -0.3,
+   "stale": false,
+   "name": "SharkNinja",
+   "sector": "Consumer Discretionary"
+  },
+  {
+   "rank": 4,
    "symbol": "PTC",
    "momentum_pct": 57.65,
    "price": 197.14,
@@ -53,7 +67,7 @@
    "sector": "Information Technology"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "symbol": "P",
    "momentum_pct": 53.34,
    "price": 136.02,
@@ -67,7 +81,7 @@
    "sector": "Information Technology"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "symbol": "CTSH",
    "momentum_pct": 50.98,
    "price": 61.56,
@@ -81,7 +95,7 @@
    "sector": "Information Technology"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "symbol": "REGN",
    "momentum_pct": 49.78,
    "price": 1026.73,
@@ -95,7 +109,7 @@
    "sector": "Health Care"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "symbol": "CRL",
    "momentum_pct": 49.46,
    "price": 358.59,
@@ -109,7 +123,7 @@
    "sector": "Health Care"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "symbol": "APA",
    "momentum_pct": 48.88,
    "price": 42.64,
@@ -123,7 +137,7 @@
    "sector": "Energy"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "symbol": "CBOE",
    "momentum_pct": 46.92,
    "price": 384.87,
@@ -137,11 +151,11 @@
    "sector": "Financials"
   },
   {
-   "rank": 10,
+   "rank": 11,
    "symbol": "OKTA",
    "momentum_pct": 45.86,
    "price": 248.97,
-   "in_portfolio": true,
+   "in_portfolio": false,
    "last_date": "2026-12-31",
    "chg_1d_pct": -2.0,
    "chg_1w_pct": 7.75,
@@ -151,7 +165,7 @@
    "sector": "Information Technology"
   },
   {
-   "rank": 11,
+   "rank": 12,
    "symbol": "PSX",
    "momentum_pct": 43.67,
    "price": 260.28,
@@ -165,7 +179,7 @@
    "sector": "Energy"
   },
   {
-   "rank": 12,
+   "rank": 13,
    "symbol": "MPC",
    "momentum_pct": 43.41,
    "price": 379.12,
@@ -179,7 +193,7 @@
    "sector": "Energy"
   },
   {
-   "rank": 13,
+   "rank": 14,
    "symbol": "HPQ",
    "momentum_pct": 40.61,
    "price": 31.83,
@@ -193,7 +207,7 @@
    "sector": "Information Technology"
   },
   {
-   "rank": 14,
+   "rank": 15,
    "symbol": "EL",
    "momentum_pct": 40.03,
    "price": 100.79,
@@ -207,7 +221,7 @@
    "sector": "Consumer Staples"
   },
   {
-   "rank": 15,
+   "rank": 16,
    "symbol": "HAS",
    "momentum_pct": 39.98,
    "price": 105.58,
@@ -221,7 +235,7 @@
    "sector": "Consumer Discretionary"
   },
   {
-   "rank": 16,
+   "rank": 17,
    "symbol": "ULTA",
    "momentum_pct": 39.74,
    "price": 583.54,
@@ -235,7 +249,7 @@
    "sector": "Consumer Discretionary"
   },
   {
-   "rank": 17,
+   "rank": 18,
    "symbol": "PLTR",
    "momentum_pct": 39.64,
    "price": 210.54,
@@ -249,7 +263,7 @@
    "sector": "Information Technology"
   },
   {
-   "rank": 18,
+   "rank": 19,
    "symbol": "VEEV",
    "momentum_pct": 37.86,
    "price": 277.59,
@@ -263,7 +277,7 @@
    "sector": "Health Care"
   },
   {
-   "rank": 19,
+   "rank": 20,
    "symbol": "A",
    "momentum_pct": 37.79,
    "price": 182.35,
@@ -277,7 +291,7 @@
    "sector": "Health Care"
   },
   {
-   "rank": 20,
+   "rank": 21,
    "symbol": "BDX",
    "momentum_pct": 35.81,
    "price": 211.2,
@@ -291,7 +305,7 @@
    "sector": "Health Care"
   },
   {
-   "rank": 21,
+   "rank": 22,
    "symbol": "ALLE",
    "momentum_pct": 35.6,
    "price": 180.2,
@@ -305,7 +319,7 @@
    "sector": "Industrials"
   },
   {
-   "rank": 22,
+   "rank": 23,
    "symbol": "COP",
    "momentum_pct": 35.45,
    "price": 139.42,
@@ -319,7 +333,7 @@
    "sector": "Energy"
   },
   {
-   "rank": 23,
+   "rank": 24,
    "symbol": "CME",
    "momentum_pct": 35.39,
    "price": 323.8,
@@ -333,7 +347,7 @@
    "sector": "Financials"
   },
   {
-   "rank": 24,
+   "rank": 25,
    "symbol": "ICE",
    "momentum_pct": 34.86,
    "price": 179.72,
@@ -347,7 +361,7 @@
    "sector": "Financials"
   },
   {
-   "rank": 25,
+   "rank": 26,
    "symbol": "SWKS",
    "momentum_pct": 34.83,
    "price": 76.51,
@@ -361,7 +375,7 @@
    "sector": "Information Technology"
   },
   {
-   "rank": 26,
+   "rank": 27,
    "symbol": "BBY",
    "momentum_pct": 34.22,
    "price": 93.44,
@@ -375,7 +389,7 @@
    "sector": "Consumer Discretionary"
   },
   {
-   "rank": 27,
+   "rank": 28,
    "symbol": "RVTY",
    "momentum_pct": 33.76,
    "price": 156.31,
@@ -389,7 +403,7 @@
    "sector": "Health Care"
   },
   {
-   "rank": 28,
+   "rank": 29,
    "symbol": "GILD",
    "momentum_pct": 33.57,
    "price": 163.84,
@@ -403,7 +417,7 @@
    "sector": "Health Care"
   },
   {
-   "rank": 29,
+   "rank": 30,
    "symbol": "TGT",
    "momentum_pct": 33.48,
    "price": 156.95,
@@ -417,7 +431,7 @@
    "sector": "Consumer Staples"
   },
   {
-   "rank": 30,
+   "rank": 31,
    "symbol": "ROP",
    "momentum_pct": 33.24,
    "price": 452.36,
@@ -431,7 +445,7 @@
    "sector": "Information Technology"
   },
   {
-   "rank": 31,
+   "rank": 32,
    "symbol": "MCK",
    "momentum_pct": 33.12,
    "price": 1093.0,
@@ -445,7 +459,7 @@
    "sector": "Health Care"
   },
   {
-   "rank": 32,
+   "rank": 33,
    "symbol": "VLO",
    "momentum_pct": 32.24,
    "price": 378.55,
@@ -459,7 +473,7 @@
    "sector": "Energy"
   },
   {
-   "rank": 33,
+   "rank": 34,
    "symbol": "NDAQ",
    "momentum_pct": 31.9,
    "price": 114.59,
@@ -473,7 +487,7 @@
    "sector": "Financials"
   },
   {
-   "rank": 34,
+   "rank": 35,
    "symbol": "DIS",
    "momentum_pct": 31.64,
    "price": 133.12,
@@ -487,7 +501,7 @@
    "sector": "Communication Services"
   },
   {
-   "rank": 35,
+   "rank": 36,
    "symbol": "PYPL",
    "momentum_pct": 31.49,
    "price": 54.48,
@@ -501,7 +515,7 @@
    "sector": "Financials"
   },
   {
-   "rank": 36,
+   "rank": 37,
    "symbol": "IT",
    "momentum_pct": 31.46,
    "price": 175.83,
@@ -515,7 +529,21 @@
    "sector": "Information Technology"
   },
   {
-   "rank": 37,
+   "rank": 38,
+   "symbol": "LNG",
+   "momentum_pct": 30.76,
+   "price": 311.78,
+   "in_portfolio": false,
+   "last_date": "2026-12-31",
+   "chg_1d_pct": -1.91,
+   "chg_1w_pct": 0.74,
+   "chg_1m_pct": -2.64,
+   "stale": false,
+   "name": "Cheniere Energy",
+   "sector": "Energy"
+  },
+  {
+   "rank": 39,
    "symbol": "CDW",
    "momentum_pct": 30.76,
    "price": 186.96,
@@ -529,7 +557,7 @@
    "sector": "Information Technology"
   },
   {
-   "rank": 38,
+   "rank": 40,
    "symbol": "LH",
    "momentum_pct": 30.1,
    "price": 381.2,
@@ -543,7 +571,7 @@
    "sector": "Health Care"
   },
   {
-   "rank": 39,
+   "rank": 41,
    "symbol": "FDS",
    "momentum_pct": 30.02,
    "price": 310.12,
@@ -557,7 +585,7 @@
    "sector": "Financials"
   },
   {
-   "rank": 40,
+   "rank": 42,
    "symbol": "ADP",
    "momentum_pct": 29.78,
    "price": 317.76,
@@ -571,7 +599,7 @@
    "sector": "Industrials"
   },
   {
-   "rank": 41,
+   "rank": 43,
    "symbol": "MSI",
    "momentum_pct": 29.56,
    "price": 565.59,
@@ -585,7 +613,7 @@
    "sector": "Information Technology"
   },
   {
-   "rank": 42,
+   "rank": 44,
    "symbol": "TMO",
    "momentum_pct": 29.43,
    "price": 720.36,
@@ -599,7 +627,7 @@
    "sector": "Health Care"
   },
   {
-   "rank": 43,
+   "rank": 45,
    "symbol": "TYL",
    "momentum_pct": 29.22,
    "price": 415.72,
@@ -613,7 +641,7 @@
    "sector": "Information Technology"
   },
   {
-   "rank": 44,
+   "rank": 46,
    "symbol": "MTD",
    "momentum_pct": 28.89,
    "price": 1660.33,
@@ -627,7 +655,21 @@
    "sector": "Health Care"
   },
   {
-   "rank": 45,
+   "rank": 47,
+   "symbol": "ROIV",
+   "momentum_pct": 28.64,
+   "price": 42.75,
+   "in_portfolio": false,
+   "last_date": "2026-12-31",
+   "chg_1d_pct": 0.28,
+   "chg_1w_pct": -1.13,
+   "chg_1m_pct": -5.4,
+   "stale": false,
+   "name": "Roivant Sciences",
+   "sector": "Health Care"
+  },
+  {
+   "rank": 48,
    "symbol": "VRSN",
    "momentum_pct": 28.57,
    "price": 349.98,
@@ -641,7 +683,7 @@
    "sector": "Information Technology"
   },
   {
-   "rank": 46,
+   "rank": 49,
    "symbol": "CVX",
    "momentum_pct": 28.41,
    "price": 215.87,
@@ -655,7 +697,7 @@
    "sector": "Energy"
   },
   {
-   "rank": 47,
+   "rank": 50,
    "symbol": "WDAY",
    "momentum_pct": 27.92,
    "price": 167.44,
@@ -667,48 +709,6 @@
    "stale": false,
    "name": "Workday, Inc.",
    "sector": "Information Technology"
-  },
-  {
-   "rank": 48,
-   "symbol": "GEHC",
-   "momentum_pct": 27.89,
-   "price": 79.07,
-   "in_portfolio": false,
-   "last_date": "2026-12-31",
-   "chg_1d_pct": -0.25,
-   "chg_1w_pct": 0.01,
-   "chg_1m_pct": -5.6,
-   "stale": false,
-   "name": "GE HealthCare",
-   "sector": "Health Care"
-  },
-  {
-   "rank": 49,
-   "symbol": "CPAY",
-   "momentum_pct": 27.4,
-   "price": 461.87,
-   "in_portfolio": false,
-   "last_date": "2026-12-31",
-   "chg_1d_pct": -0.82,
-   "chg_1w_pct": -0.86,
-   "chg_1m_pct": 2.86,
-   "stale": false,
-   "name": "Corpay",
-   "sector": "Financials"
-  },
-  {
-   "rank": 50,
-   "symbol": "IDXX",
-   "momentum_pct": 27.26,
-   "price": 721.82,
-   "in_portfolio": false,
-   "last_date": "2026-12-31",
-   "chg_1d_pct": -0.62,
-   "chg_1w_pct": -0.36,
-   "chg_1m_pct": 1.69,
-   "stale": false,
-   "name": "Idexx Laboratories",
-   "sector": "Health Care"
   }
  ]
 }
